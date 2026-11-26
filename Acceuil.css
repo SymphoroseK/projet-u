@@ -1,0 +1,496 @@
+.Deux{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-right: 1500px;
+   margin-top: -10px;
+}
+.img{
+    width: 100px;
+    margin-left: ;
+}
+.Deux span{
+    color: blue;
+}
+.liens{
+   
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   margin-top: -50px;
+    gap: 200px;
+}
+a{
+    text-decoration: none;
+    font-size: 25px;
+    color: blue;
+
+}
+.liens1 {
+    display: flex;
+   justify-content: center;
+   align-items: center;
+  gap: 45px;
+  position: fixed;
+  margin-top: -10px;
+   
+}
+.liens2 {
+ margin-left: 1350px;
+ display: flex;
+ gap: 30px;
+ margin-top: -10px;
+ color: blue;
+
+}
+.liens2 .uno{
+background-color: rgb(151, 151, 212);
+padding: 15px;
+border-radius: 10px;
+
+}
+.liens2 .dos{
+background-color: rgb(151, 151, 212);
+padding: 15px;
+border-radius: 10px;
+}
+
+nav{
+    background-color: rgb(248, 243, 243);
+    padding: 50px;
+}
+header{
+    position: sticky;
+      top: 0;
+    z-index: 1000;
+}
+.image{
+     background-image:url("WhatsApp Image 2026-11-25 at 16.12.21.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    color:black;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 800px;
+}
+.imo{
+    margin-top: -50px;
+}
+.texte{
+    margin-right: 1100px;
+    margin-top: -300px;
+}
+.image h1{
+   
+    color: blue;
+    font-size: 130px;
+    margin-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 200px;
+}
+span{
+    color: white;
+}
+.image h2 span{
+    color: white;
+     font-family: Arial, Helvetica, sans-serif;
+    
+}
+.image h2{
+font-size: 60px;
+margin-top: -30px;
+margin-left: 24px;
+}
+.image p{
+    font-size: 40px;
+    color:rgb(240, 240, 243);
+     font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60px;
+    margin-top:80px
+}
+.Deux h1{
+    margin-top: -5px;
+    font-size: 40px;
+}
+.image p span{
+    color: blue;
+}
+.liens2 .uno:hover{
+    background-color: blueviolet;
+    box-shadow: 0px 0px 30px rgb(213, 169, 169);
+}
+.liens2 .dos:hover{
+    background-color: blueviolet;
+    box-shadow: 0px 0px 30px rgb(213, 169, 169);
+}
+.cadre1{
+    border: 1px solid blue;
+    padding: 40px;
+    font-size: 20px;
+  border-radius: 20px;
+   box-shadow: 0px 0px 30px blue;
+   
+}
+.cadre2{
+     padding:40px;
+    border: 1px solid;
+      font-size: 20px;
+       border-radius: 20px;
+   box-shadow: 0px 0px 30px blue;
+   
+
+}
+.cadre3{
+     padding: 40px;
+    border: 1px solid;
+      font-size: 20px;
+       border-radius: 20px;
+   box-shadow: 0px 0px 30px blue;
+   
+
+}
+.cadre4{
+     padding: 30px;
+    border: 1px solid;
+      font-size: 20px;
+       border-radius: 20px;
+   box-shadow: 0px 0px 30px blue;
+   
+
+}
+.ensemble{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+.cadre1:hover{
+    box-shadow: 0px 0px 30px blue;
+    transform: translateY(-5px);
+}
+.cadre2:hover{
+    box-shadow: 0px 0px 30px blue;
+    transform: translateY(-5px);
+}
+.cadre3:hover{
+    box-shadow: 0px 0px 30px blue;
+    transform: translateY(-5px);
+}
+.cadre4:hover{
+    box-shadow: 0px 0px 30px blue;
+    transform: translateY(-5px);
+}
+.uo h2{
+    text-align: center;
+    font-size: 30px;
+}
+#apropos p span {
+   
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 40px;
+    text-align: center;
+    width: 100px;
+     background-color: rgb(13, 13, 99);
+     box-shadow: 0px 0px 20px blue;
+}
+
+  .menu-btn {
+    display: block;
+  }
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+.one p{
+    font-size: 30px;
+    text-align: justify;
+}
+.one h1 span{
+    font-size: 20px;
+    background-color: rgb(13, 13, 99);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+.one{
+   border-right: 2px solid;
+   padding-right: 20px;
+}
+.two h1 span{
+    font-size: 20px;
+    background-color: rgb(13, 13, 99);
+    padding: 20px;
+    border-radius: 20px;
+}
+.two{
+   border-right: 2px solid;
+   padding-right: px;
+   padding-left: 30px;
+   margin-top: px;
+}
+.two p{
+    font-size: 30px;
+    text-align: justify;
+}
+main{
+    background-color: #d8e3fa;
+}
+.tout{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background: #cad9f9;
+   
+}
+
+.un{
+    text-align: center;
+   
+}
+.el{
+    text-align: center;
+}
+.Veine{
+   background-color: aquamarine;
+}
+.contact-section {
+    padding: 80px 8%;
+    background: #ceddfe;
+    text-align: center;
+    font-size: 25px;
+}
+
+.contact-header {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-label {
+    color: #1673e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.contact-header h1 {
+    font-size: 42px;
+    color: #09245a;
+    margin: 15px 0;
+}
+
+.contact-header p {
+    color: #536782;
+    line-height: 1.7;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.contact-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 35, 90, 0.08);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+}
+
+.contact-icon {
+    width: 70px;
+    height: 70px;
+    margin: auto auto 20px;
+    background: #e5efff;
+    color: #1262db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 28px;
+}
+
+.contact-card h3 {
+    color: #09245a;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #536782;
+}
+
+.contact-social {
+    margin-top: 60px;
+}
+
+.contact-social h2 {
+    color: #09245a;
+    margin-bottom: 15px;
+}
+
+.contact-social p {
+    color: #536782;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.social-icons a {
+    width: 55px;
+    height: 55px;
+    background: #0b45b5;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #1680ff;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-header h1 {
+        font-size: 32px;
+    }
+}
+.footer {
+    background: #061d50;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:220px;
+    font-size: 25px;
+}
+
+.footer h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #60a5fa;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-top: 20px;
+    font-size: 20px;
+}
+a {
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background: #1a4fb0;
+  transition: width 0.6s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+/* ===== Responsive MyInternship ===== */
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+@media (max-width: 1100px) {
+ .Deux { margin: 0; justify-content:flex-start; }
+ nav { padding: 12px 20px; }
+ .liens { margin:0; gap:25px; justify-content:flex-end; }
+ .liens1 { position:static; margin:0; gap:20px; }
+ .liens2 { margin:0; gap:12px; }
+ .texte { margin:0; padding:25px; }
+ .image { height:auto; min-height:600px; }
+ .image h1 { font-size:clamp(42px,8vw,90px); margin:0; }
+ .image h2 { font-size:clamp(25px,4vw,45px); margin:15px 0; }
+ .image p { font-size:clamp(18px,2.5vw,28px); margin:25px 0; }
+ .ensemble { flex-wrap:wrap; gap:20px; padding:0 20px; }
+ .ensemble > div { flex:1 1 220px; }
+ .tout { flex-wrap:wrap; padding:20px; gap:20px; }
+ .one,.two { flex:1 1 350px; border:0; padding:15px; }
+ .one p,.two p { font-size:22px; }
+ .footer { gap:25px; flex-wrap:wrap; font-size:18px; }
+}
+@media (max-width: 768px) {
+ header nav { display:flex; flex-direction:column; gap:12px; padding:10px 14px; }
+ .Deux { width:100%; }
+ .img { width:65px; margin:0; }
+ .Deux h1 { font-size:28px; }
+ .liens { display:none; width:100%; flex-direction:column; align-items:stretch; gap:12px; }
+ .liens.open { display:flex; }
+ .liens1,.liens2 { position:static; display:flex; flex-direction:column; gap:10px; margin:0; align-items:stretch; }
+ .liens a { display:block; text-align:center; font-size:18px; padding:10px; }
+ .menu-btn { display:block; position:absolute; top:18px; right:18px; color:#09245a; }
+ header { position:sticky; top:0; }
+ nav { padding-right:60px; }
+ .image { min-height:480px; height:auto; padding:30px 15px; }
+ .texte { padding:10px; }
+ .image h1 { font-size:44px; }
+ .image h2 { font-size:26px; line-height:1.3; }
+ .image p { font-size:18px; margin:25px 0; }
+ .ensemble { flex-direction:column; align-items:stretch; padding:15px; }
+ .ensemble > div { width:100%; }
+ .uo h2 { font-size:24px; padding:0 12px; }
+ #apropos p span { font-size:24px; padding:12px; width:auto; }
+ .tout { flex-direction:column; padding:15px; }
+ .one,.two { width:100%; padding:10px; border:0; }
+ .one p,.two p { font-size:18px; text-align:left; }
+ .one h1 span,.two h1 span { font-size:18px; padding:12px; }
+ .contact-section { padding:45px 18px; font-size:18px; }
+ .contact-header h1 { font-size:30px; }
+ .contact-container { grid-template-columns:1fr; gap:16px; margin-top:30px; }
+ .contact-card { padding:25px 16px; }
+ .social-icons { flex-wrap:wrap; }
+ .footer { flex-direction:column; gap:12px; padding:25px 15px; }
+ .footer-links { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+ .footer-links a { margin:0; }
+ .copyright { font-size:14px; }
+}

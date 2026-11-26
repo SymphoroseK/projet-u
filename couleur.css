@@ -1,0 +1,57 @@
+.uno{
+    background-image:url("WhatsApp Image 2026-11-25 at 09.56.45.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    color:black;
+    text-align: center;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tout{
+   margin-right: 1100px;
+   margin-top:-150px;
+}
+input{
+    width: 680px;
+    padding: 30px;
+    border-radius: 20px;
+    outline: none;
+}
+p{
+    color:whitesmoke ;
+    font-size: 40px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    font-size: 30px;
+    color: rgb(249, 247, 250);
+    background-color: blueviolet;
+    padding: 20px;
+    border-radius: 20px;
+}
+input:focus{
+    transform: translateZ(20px);
+     box-shadow: 0px 0px 30px azure ; 
+}
+a:focus{
+     box-shadow: 0px 0px 30px rgb(250, 162, 162) ; 
+}
+a:hover{
+    background-color: rgb(188, 136, 240);
+}!
+* { box-sizing:border-box; }
+@media(max-width:768px){
+ .uno { height:auto; min-height:100vh; padding:25px 15px; }
+ .tout { margin:0; width:100%; max-width:520px; padding:20px; background:rgba(0,0,0,.35); border-radius:18px; }
+ input { width:100%; padding:15px; }
+ p { font-size:28px; }
+ a { font-size:18px; padding:12px; }
+ form br { display:none; }
+ form input { margin:12px 0; }
+}
+@media(min-width:769px) and (max-width:1100px){ .tout{margin:0 25px;} input{width:min(75vw,680px);} }
